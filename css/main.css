@@ -1,0 +1,15 @@
+.carousel-indicators {
+  bottom: 20px; /* sube un poco los indicadores para que no queden tan abajo */
+}
+
+.carousel-indicators button {
+  width: 15px;      /* aumenta el ancho para que se vean mejor */
+  height: 15px;      /* altura de las barras */
+  border-radius: 50%;
+  background-color: rgba(69, 0, 0, 0.5); /* color base */
+  transition: background-color 0.3s ease;
+}
+
+.carousel-indicators button.active {
+  background-color: rgb(69, 0, 0); /* color activo más oscuro y visible */
+}

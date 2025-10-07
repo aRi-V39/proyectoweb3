@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prueba</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="row g-9">
+        <aside class="nav flex-column col-md-3 bg-dark text-white">
+            <h1 class="px-4">Sidebar</h1>
+            <ul>
+                <li class="nav-link" aria-current="page" href="#">Formulario de Registro</li>
+                <li class="nav-link" href="#">Alertas</li>
+                <li class="nav-link" href="#">Acordeon de Informacion</li>
+            </ul>
+        </aside>
+
+        <form class="col-md-9 needs-validation" novalidate>
+            <h1 class="px-2">Formulario de Registro</h1>
+            <div class="mb-3">
+                <label for="validarNombre" class="form-label">Nombre</label>
+                <input type="text" class="form-control" id="validarNombre" placeholder="Ingresa tu nombre" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="validarCorreo" class="form-label">Correo Electrónico</label>
+                <input type="email" class="form-control" id="validarCorreo" placeholder="Ingresa tu correo" required>
+            </div>
+
+            <div class="mb-3">
+                <label for="validarContrasena" class="form-label">Contraseña</label>
+                <input type="password" class="form-control" id="validarContrasena" placeholder="Ingresa tu contraseña" required>
+            </div>
+
+            <div>
+                <button class="btn btn-primary" type="submit">Registrar</button>
+                <button class="btn btn-success" type="submit">Registrar con Éxito</button>
+                <button class="btn btn-danger" type="submit">Cancelar Registro</button>
+            </div>
+            
+            <div class="py-4">
+                <div class="alert alert-success" role="alert">
+                    Registro exitoso, ¡Bienvenido!
+                </div>
+                
+                <div class="alert alert-warning" role="alert">
+                    Advertencia: Asegurese de llenar todos los campos
+                </div>
+                
+                <div class="alert alert-danger" role="alert">
+                    Error: Hubo un problema con el registro
+                </div>
+            </div>
+        </form>
+        
+        </div>
+    </div>
+
+
+<script src="js/popper.min.js" integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo" crossorigin="anonymous"></script>
+<script src="js/bootstrap.min.js" integrity="sha384-oesi62hOLfzrys4LxRF63OJCXdXDipiYWBnvTl9Y9/TRlw5xlKIEHpNyvvDShgf/" crossorigin="anonymous"></script>
+
+</body>
+</html>
